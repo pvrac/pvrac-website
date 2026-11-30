@@ -17,7 +17,7 @@ export default function MembershipPage() {
         <div className="container">
           <h2 className="section-title on-dark">Membership Pricing</h2>
 
-          <div className={styles.special}>
+          {/* <div className={styles.special}>
             <span className={styles.specialFlag}>🔥 Limited Time Offer</span>
             <h3 className={styles.specialTitle}>
               Pay <span className={styles.specialAmount}>R500</span> now - covered until the
@@ -45,16 +45,16 @@ export default function MembershipPage() {
               ⚠️ Excludes the R230 ASA license fee, which is payable separately for competitive
               members. Offer applies to the club fee only.
             </p>
-          </div>
+          </div> */}
 
           <div className={styles.membershipGrid}>
             <div className={styles.pricingCard}>
               <h3>Senior Membership</h3>
               <div className={styles.price}>
-                R530 <span className={styles.priceUnit}>p.a.</span>
+                R680 <span className={styles.priceUnit}>p.a.</span>
               </div>
               <div className={styles.priceBreakdown}>
-                <div>Club Fee: R300</div>
+                <div>Club Fee: R450</div>
                 <div>ASA License: R230</div>
               </div>
               <p>
@@ -66,10 +66,10 @@ export default function MembershipPage() {
             <div className={styles.pricingCard}>
               <h3>Junior Membership</h3>
               <div className={styles.price}>
-                R430 <span className={styles.priceUnit}>p.a.</span>
+                R580 <span className={styles.priceUnit}>p.a.</span>
               </div>
               <div className={styles.priceBreakdown}>
-                <div>Club Fee: R300</div>
+                <div>Club Fee: R450</div>
                 <div>ASA License: R130</div>
               </div>
               <p>
@@ -81,7 +81,7 @@ export default function MembershipPage() {
             <div className={styles.pricingCard}>
               <h3>Social Membership</h3>
               <div className={styles.price}>
-                R300 <span className={styles.priceUnit}>p.a.</span>
+                R450 <span className={styles.priceUnit}>p.a.</span>
               </div>
               <div className={styles.priceBreakdown}>
                 <div>Club Fee Only</div>

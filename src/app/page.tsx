@@ -25,7 +25,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className={styles.specialStrip}>
+      {/* <section className={styles.specialStrip}>
         <div className={`container ${styles.specialStripInner}`}>
           <div className={styles.specialStripText}>
             <span className={styles.specialStripFlag}>🔥 2026 Joining Special</span>
@@ -39,7 +39,7 @@ export default function HomePage() {
             Claim The Special
           </Link>
         </div>
-      </section>
+      </section> */}
 
       <section className={styles.intro}>
         <div className="container">
