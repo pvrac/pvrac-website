@@ -249,10 +249,10 @@ export const EVENTS: ClubEvent[] = [
   },
   {
      type: 'event',
-     date: '2026-12-18',
+     date: '2026-12-14',
      title: "Waterkloof Christmas Lights Run",
-     location: 'tbd',
-     description: 'Details soon',
+     location: 'Harlequins club',
+     description: 'Approx. 8.5km. Walkers start in Lawley and join en route. Family welcome. Kuier at the pub afterwards.',
      //photo: '/images/events/PinkBreast.webp',
   },
   {
