@@ -47,6 +47,11 @@ export default function MembershipPage() {
             </p>
           </div> */}
 
+          <p className={styles.priceNotice}>
+            <strong>Price increase:</strong> the club fee goes up by R50, from R450 to{' '}
+            <strong>R500</strong>, at the end of January 2027.
+          </p>
+
           <div className={styles.membershipGrid}>
             <div className={styles.pricingCard}>
               <h3>Senior Membership</h3>
@@ -109,7 +114,7 @@ export default function MembershipPage() {
                 </small>
               </li>
               <li data-step="2">
-                Complete the ASA 2026 License form
+                Complete the ASA 2027 License form
                 <br />
                 <small>Official Athletics South Africa registration document</small>
               </li>
@@ -165,7 +170,7 @@ export default function MembershipPage() {
             <div className={styles.formCard}>
               <div className={styles.formIcon}>📄</div>
               <h3>ASA License Form</h3>
-              <p>Official Athletics South Africa permanent license application form for 2026</p>
+              <p>Official Athletics South Africa permanent license application form for 2027</p>
               <a href={withBasePath('/forms/ASA-License-Form.pdf')} download className={styles.downloadBtn}>
                 📥 Download PDF
               </a>
