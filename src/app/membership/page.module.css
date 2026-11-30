@@ -117,6 +117,22 @@
   padding: 0.8rem 1rem;
 }
 
+/* Heads-up above the pricing cards. Deliberately a slim tinted strip, much
+   quieter than the gold .special card. */
+.priceNotice {
+  background: rgba(255, 214, 10, 0.12);
+  border-left: 4px solid var(--gold);
+  border-radius: 0 10px 10px 0;
+  padding: 0.9rem 1.25rem;
+  margin-bottom: 2rem;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.priceNotice strong {
+  color: var(--gold);
+}
+
 .membershipGrid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
